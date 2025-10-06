@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card-container {
+    width: 400px;
+    height: 600px;
+    background-color: #f0f0f0; /* Use a color similar to the background */
+    position: relative;
+    overflow: hidden;
+}
+
+.heading-box {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 10px 20px;
+    transform: rotate(-10deg); /* Tilt the box */
+    position: absolute;
+    top: 50px;
+    left: 20px;
+}
+
+.quote-box {
+    background-color: #6a0dad; /* A deep purple color */
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    position: absolute;
+    top: 150px;
+    left: 40px;
+    right: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.quote-box::after {
+    content: '”'; /* Note: you can use two quotes for the effect */
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 80px;
+    color: rgba(255, 255, 255, 0.3); /* Semi-transparent white */
+    font-weight: bold;
+}
+    </style>
+</head>
+<body>
+    <div class="card-container">
+    <div class="heading-box">
+        <p>#Reflection</p>
+    </div>
+    <div class="quote-box">
+        <p class="quote-text">Understanding is a key that unlocks possibilities. Without understanding, you will be stranded, handicapped, and limited in life regardless of the resources at your disposal. The good news is that the Lord can give you understanding if you ask Him.</p>
+        <div class="quote-marks">
+            <p>"</p>
+        </div>
+    </div>
+    <div class="author-info">
+        <p class="author-name">#ENEJI VICTOR</p>
+        <p class="contact-info">+234-8132833329</p>
+    </div>
+</div>
+</body>
+</html>
